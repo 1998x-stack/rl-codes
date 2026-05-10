@@ -1,0 +1,16 @@
+{
+  "algorithm": "acktr",
+  "environment": "CartPole-v1",
+  "episodes": 200,
+  "max_steps": 500,
+  "started_at": "2026-05-10T15:20:34.892148",
+  "status": "completed",
+  "error": null,
+  "completed_at": "2026-05-10T15:20:55.031325",
+  "elapsed_seconds": 20.1,
+  "total_steps": 4917,
+  "steps_per_sec": 244.2,
+  "best_reward": 123.0,
+  "final_avg_reward": 13.9,
+  "episodes_completed": 200
+}

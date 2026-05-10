@@ -1,0 +1,23 @@
+======================================================================
+  Experiment: discrete_ppo on CartPole-v1
+  Started:    2026-05-10T15:22:12.420412
+  Output:     /mnt/sda4/code/github/rl-codes/experiments/results/discrete_ppo_CartPole-v1
+======================================================================
+
+Algorithm: discrete_ppo | Env: CartPole-v1
+  Obs: (4,) | Action: (2,) (discrete)
+  Device: cpu
+  Update: per_episode
+  Logs:   /mnt/sda4/code/github/rl-codes/experiments/results/discrete_ppo_CartPole-v1/logs/discrete_ppo/CartPole-v1/
+  CSV:    /mnt/sda4/code/github/rl-codes/experiments/results/discrete_ppo_CartPole-v1/logs/discrete_ppo/CartPole-v1/metrics.csv
+
+
+======================================================================
+  Experiment completed successfully!
+  Episodes:     200
+  Total steps:  5009
+  Time:         46.9s
+  Steps/sec:    106.7
+  Best reward:  94.0
+  Final avg:    25.6
+======================================================================

@@ -1,0 +1,23 @@
+======================================================================
+  Experiment: a2c on CartPole-v1
+  Started:    2026-05-10T15:19:54.020670
+  Output:     /mnt/sda4/code/github/rl-codes/experiments/results/a2c_CartPole-v1
+======================================================================
+
+Algorithm: a2c | Env: CartPole-v1
+  Obs: (4,) | Action: (2,) (discrete)
+  Device: cpu
+  Update: per_episode
+  Logs:   /mnt/sda4/code/github/rl-codes/experiments/results/a2c_CartPole-v1/logs/a2c/CartPole-v1/
+  CSV:    /mnt/sda4/code/github/rl-codes/experiments/results/a2c_CartPole-v1/logs/a2c/CartPole-v1/metrics.csv
+
+
+======================================================================
+  Experiment completed successfully!
+  Episodes:     200
+  Total steps:  4293
+  Time:         24.2s
+  Steps/sec:    177.5
+  Best reward:  81.0
+  Final avg:    22.2
+======================================================================

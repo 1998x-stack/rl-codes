@@ -1,0 +1,94 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rl-codes"
+version = "0.1.0"
+description = "23 Reinforcement Learning algorithms implemented in PyTorch — factory pattern, unified interface"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "RL Codes Contributors", email = "rl-codes@example.com"}
+]
+keywords = [
+    "reinforcement-learning",
+    "deep-rl",
+    "pytorch",
+    "dqn",
+    "ppo",
+    "sac",
+    "td3",
+    "ddpg",
+    "a2c",
+    "rainbow",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+dependencies = [
+    "torch>=2.0.0",
+    "numpy>=1.24.0",
+    "gymnasium>=1.0.0",
+    "loguru>=0.7.0",
+    "tensorboardX>=2.6.0",
+    "matplotlib>=3.7.0",
+]
+
+[project.optional-dependencies]
+atari = ["ale-py>=0.8.0", "AutoROM[accept-rom-license]"]
+box2d = ["box2d-py>=2.3.5", "gymnasium[box2d]"]
+mujoco = ["gymnasium[mujoco]"]
+dev = [
+    "pytest>=7.0",
+    "black>=23.0",
+    "ruff>=0.1.0",
+    "mypy>=1.0",
+    "sphinx>=7.0",
+    "sphinx-rtd-theme>=1.3",
+    "myst-parser>=2.0",
+]
+docs = [
+    "sphinx>=7.0",
+    "sphinx-rtd-theme>=1.3",
+    "myst-parser>=2.0",
+    "sphinx-autodoc-typehints>=1.24",
+]
+all = ["rl-codes[atari,box2d,mujoco,dev,docs]"]
+
+[project.scripts]
+rl-train = "rl_codes.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/1998x-stack/rl-codes"
+Documentation = "https://1998x-stack.github.io/rl-codes"
+Repository = "https://github.com/1998x-stack/rl-codes"
+Issues = "https://github.com/1998x-stack/rl-codes/issues"
+
+[tool.setuptools.packages.find]
+include = ["rl_codes*", "rl_codes.*"]
+
+[tool.setuptools.package-data]
+rl_codes = ["configs/*.json"]
+
+[tool.black]
+line-length = 100
+target-version = ["py310"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

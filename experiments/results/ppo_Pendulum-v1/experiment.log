@@ -1,0 +1,23 @@
+======================================================================
+  Experiment: ppo on Pendulum-v1
+  Started:    2026-05-10T15:14:30.492387
+  Output:     /mnt/sda4/code/github/rl-codes/experiments/results/ppo_Pendulum-v1
+======================================================================
+
+Algorithm: ppo | Env: Pendulum-v1
+  Obs: (3,) | Action: (1,) (box)
+  Device: cpu
+  Update: per_episode
+  Logs:   /mnt/sda4/code/github/rl-codes/experiments/results/ppo_Pendulum-v1/logs/ppo/Pendulum-v1/
+  CSV:    /mnt/sda4/code/github/rl-codes/experiments/results/ppo_Pendulum-v1/logs/ppo/Pendulum-v1/metrics.csv
+
+
+======================================================================
+  Experiment completed successfully!
+  Episodes:     200
+  Total steps:  40000
+  Time:         538.6s
+  Steps/sec:    74.3
+  Best reward:  -732.7
+  Final avg:    -1424.4
+======================================================================

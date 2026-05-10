@@ -1,0 +1,13 @@
+======================================================================
+  Experiment: discrete_sac on CartPole-v1
+  Started:    2026-05-10T15:23:17.466566
+  Output:     /mnt/sda4/code/github/rl-codes/experiments/results/discrete_sac_CartPole-v1
+======================================================================
+
+Algorithm: discrete_sac | Env: CartPole-v1
+  Obs: (4,) | Action: (2,) (discrete)
+  Device: cpu
+  Update: per_step
+  Logs:   /mnt/sda4/code/github/rl-codes/experiments/results/discrete_sac_CartPole-v1/logs/discrete_sac/CartPole-v1/
+  CSV:    /mnt/sda4/code/github/rl-codes/experiments/results/discrete_sac_CartPole-v1/logs/discrete_sac/CartPole-v1/metrics.csv
+

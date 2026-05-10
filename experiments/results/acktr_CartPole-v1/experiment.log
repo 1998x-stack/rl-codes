@@ -1,0 +1,23 @@
+======================================================================
+  Experiment: acktr on CartPole-v1
+  Started:    2026-05-10T15:20:34.892084
+  Output:     /mnt/sda4/code/github/rl-codes/experiments/results/acktr_CartPole-v1
+======================================================================
+
+Algorithm: acktr | Env: CartPole-v1
+  Obs: (4,) | Action: (2,) (discrete)
+  Device: cpu
+  Update: per_episode
+  Logs:   /mnt/sda4/code/github/rl-codes/experiments/results/acktr_CartPole-v1/logs/acktr/CartPole-v1/
+  CSV:    /mnt/sda4/code/github/rl-codes/experiments/results/acktr_CartPole-v1/logs/acktr/CartPole-v1/metrics.csv
+
+
+======================================================================
+  Experiment completed successfully!
+  Episodes:     200
+  Total steps:  4917
+  Time:         20.1s
+  Steps/sec:    244.2
+  Best reward:  123.0
+  Final avg:    13.9
+======================================================================

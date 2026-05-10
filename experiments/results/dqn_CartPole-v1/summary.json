@@ -1,0 +1,16 @@
+{
+  "algorithm": "dqn",
+  "environment": "CartPole-v1",
+  "episodes": 200,
+  "max_steps": 500,
+  "started_at": "2026-05-10T15:14:39.394991",
+  "status": "completed",
+  "error": null,
+  "completed_at": "2026-05-10T15:15:25.428634",
+  "elapsed_seconds": 46.0,
+  "total_steps": 2143,
+  "steps_per_sec": 46.6,
+  "best_reward": 31.0,
+  "final_avg_reward": 10.05,
+  "episodes_completed": 200
+}

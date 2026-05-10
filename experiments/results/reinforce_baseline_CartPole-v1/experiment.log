@@ -1,0 +1,23 @@
+======================================================================
+  Experiment: reinforce_baseline on CartPole-v1
+  Started:    2026-05-10T15:17:08.611987
+  Output:     /mnt/sda4/code/github/rl-codes/experiments/results/reinforce_baseline_CartPole-v1
+======================================================================
+
+Algorithm: reinforce_baseline | Env: CartPole-v1
+  Obs: (4,) | Action: (2,) (discrete)
+  Device: cpu
+  Update: per_episode
+  Logs:   /mnt/sda4/code/github/rl-codes/experiments/results/reinforce_baseline_CartPole-v1/logs/reinforce_baseline/CartPole-v1/
+  CSV:    /mnt/sda4/code/github/rl-codes/experiments/results/reinforce_baseline_CartPole-v1/logs/reinforce_baseline/CartPole-v1/metrics.csv
+
+
+======================================================================
+  Experiment completed successfully!
+  Episodes:     200
+  Total steps:  34154
+  Time:         153.3s
+  Steps/sec:    222.7
+  Best reward:  500.0
+  Final avg:    300.7
+======================================================================

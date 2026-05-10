@@ -1,0 +1,16 @@
+{
+  "algorithm": "ppo",
+  "environment": "Pendulum-v1",
+  "episodes": 200,
+  "max_steps": 200,
+  "started_at": "2026-05-10T15:14:30.492444",
+  "status": "completed",
+  "error": null,
+  "completed_at": "2026-05-10T15:23:29.137789",
+  "elapsed_seconds": 538.6,
+  "total_steps": 40000,
+  "steps_per_sec": 74.3,
+  "best_reward": -732.6624,
+  "final_avg_reward": -1424.4142,
+  "episodes_completed": 200
+}

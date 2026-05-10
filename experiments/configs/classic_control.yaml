@@ -1,0 +1,63 @@
+# Classic Control Experiments
+# Low-dimensional, fast-running environments for algorithm validation
+
+experiments:
+  - algo: dqn
+    env: CartPole-v1
+    episodes: 200
+    max_steps: 500
+    description: "DQN baseline on CartPole — should converge quickly"
+
+  - algo: double_dqn
+    env: CartPole-v1
+    episodes: 200
+    max_steps: 500
+    description: "Double DQN — reduced overestimation"
+
+  - algo: reinforce
+    env: CartPole-v1
+    episodes: 300
+    max_steps: 500
+    description: "Pure REINFORCE — expect high variance"
+
+  - algo: reinforce_baseline
+    env: CartPole-v1
+    episodes: 300
+    max_steps: 500
+    description: "REINFORCE + Baseline — should reduce variance"
+
+  - algo: a2c
+    env: CartPole-v1
+    episodes: 200
+    max_steps: 500
+    description: "A2C synchronous actor-critic"
+
+  - algo: acktr
+    env: CartPole-v1
+    episodes: 200
+    max_steps: 500
+    description: "ACKTR — K-FAC natural gradient"
+
+  - algo: ppo
+    env: Pendulum-v1
+    episodes: 200
+    max_steps: 200
+    description: "PPO on continuous pendulum"
+
+  - algo: sac
+    env: Pendulum-v1
+    episodes: 200
+    max_steps: 200
+    description: "SAC max-entropy on pendulum"
+
+  - algo: td3
+    env: Pendulum-v1
+    episodes: 200
+    max_steps: 200
+    description: "TD3 deterministic on pendulum"
+
+  - algo: ddpg
+    env: Pendulum-v1
+    episodes: 200
+    max_steps: 200
+    description: "DDPG baseline continuous"

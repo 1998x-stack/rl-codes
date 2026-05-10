@@ -1,0 +1,16 @@
+{
+  "algorithm": "discrete_ppo",
+  "environment": "CartPole-v1",
+  "episodes": 200,
+  "max_steps": 500,
+  "started_at": "2026-05-10T15:22:12.420468",
+  "status": "completed",
+  "error": null,
+  "completed_at": "2026-05-10T15:22:59.345858",
+  "elapsed_seconds": 46.9,
+  "total_steps": 5009,
+  "steps_per_sec": 106.7,
+  "best_reward": 94.0,
+  "final_avg_reward": 25.55,
+  "episodes_completed": 200
+}

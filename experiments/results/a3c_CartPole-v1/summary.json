@@ -1,0 +1,15 @@
+{
+  "algorithm": "a3c",
+  "environment": "CartPole-v1",
+  "episodes": 100,
+  "max_steps": 500,
+  "started_at": "2026-05-10T15:35:07.367260",
+  "status": "completed",
+  "error": null,
+  "completed_at": "2026-05-10T15:35:15.090758",
+  "elapsed_seconds": 8.1,
+  "total_steps": 1436,
+  "best_reward": 65.0,
+  "final_avg_reward": 14.36,
+  "episodes_completed": 100
+}

@@ -1,0 +1,15 @@
+{
+  "algorithm": "discrete_sac",
+  "environment": "CartPole-v1",
+  "episodes": 100,
+  "max_steps": 500,
+  "started_at": "2026-05-10T15:26:10.611613",
+  "status": "completed",
+  "error": null,
+  "completed_at": "2026-05-10T15:35:07.366916",
+  "elapsed_seconds": 537.4,
+  "total_steps": 15846,
+  "best_reward": 500.0,
+  "final_avg_reward": 158.46,
+  "episodes_completed": 100
+}

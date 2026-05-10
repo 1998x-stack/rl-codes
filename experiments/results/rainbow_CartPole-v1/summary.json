@@ -1,0 +1,14 @@
+{
+  "algorithm": "rainbow",
+  "environment": "CartPole-v1",
+  "episodes": 30,
+  "max_steps": 500,
+  "started_at": "2026-05-10T15:49:03.138066",
+  "status": "completed",
+  "error": null,
+  "completed_at": "2026-05-10T15:49:55.604155",
+  "elapsed_seconds": 52.6,
+  "best_reward": 12.0,
+  "final_avg_reward": 9.5667,
+  "episodes_completed": 30
+}

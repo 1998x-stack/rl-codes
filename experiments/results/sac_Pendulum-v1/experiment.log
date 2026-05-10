@@ -1,0 +1,13 @@
+======================================================================
+  Experiment: sac on Pendulum-v1
+  Started:    2026-05-10T15:23:41.924821
+  Output:     /mnt/sda4/code/github/rl-codes/experiments/results/sac_Pendulum-v1
+======================================================================
+
+Algorithm: sac | Env: Pendulum-v1
+  Obs: (3,) | Action: (1,) (box)
+  Device: cpu
+  Update: per_step
+  Logs:   /mnt/sda4/code/github/rl-codes/experiments/results/sac_Pendulum-v1/logs/sac/Pendulum-v1/
+  CSV:    /mnt/sda4/code/github/rl-codes/experiments/results/sac_Pendulum-v1/logs/sac/Pendulum-v1/metrics.csv
+

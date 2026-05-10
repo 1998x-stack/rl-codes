@@ -1,0 +1,25 @@
+# ──────────────────────────────────────────────────────
+# RL Codes — Python Dependencies
+# ──────────────────────────────────────────────────────
+
+# Core
+torch>=2.0.0
+numpy>=1.24.0
+gymnasium>=1.0.0
+
+# Logging & Utils
+loguru>=0.7.0
+tensorboardX>=2.6.0
+matplotlib>=3.7.0
+
+# Environments (optional — install as needed)
+# Atari:
+# ale-py>=0.8.0
+# AutoROM[accept-rom-license]
+
+# Box2D:
+# box2d-py>=2.3.5
+# gymnasium[box2d]
+
+# MuJoCo (requires system libs, see Dockerfile):
+# gymnasium[mujoco]

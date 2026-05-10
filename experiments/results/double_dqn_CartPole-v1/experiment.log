@@ -1,0 +1,23 @@
+======================================================================
+  Experiment: double_dqn on CartPole-v1
+  Started:    2026-05-10T15:20:08.720779
+  Output:     /mnt/sda4/code/github/rl-codes/experiments/results/double_dqn_CartPole-v1
+======================================================================
+
+Algorithm: double_dqn | Env: CartPole-v1
+  Obs: (4,) | Action: (2,) (discrete)
+  Device: cpu
+  Update: per_step
+  Logs:   /mnt/sda4/code/github/rl-codes/experiments/results/double_dqn_CartPole-v1/logs/double_dqn/CartPole-v1/
+  CSV:    /mnt/sda4/code/github/rl-codes/experiments/results/double_dqn_CartPole-v1/logs/double_dqn/CartPole-v1/metrics.csv
+
+
+======================================================================
+  Experiment completed successfully!
+  Episodes:     200
+  Total steps:  6740
+  Time:         111.7s
+  Steps/sec:    60.4
+  Best reward:  269.0
+  Final avg:    51.3
+======================================================================

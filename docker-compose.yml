@@ -1,0 +1,42 @@
+# ──────────────────────────────────────────────────────
+# RL Codes — Reinforcement Learning Algorithms Collection
+# Docker Compose
+# ──────────────────────────────────────────────────────
+services:
+  # CPU-only training
+  rl-cpu:
+    build:
+      context: .
+      target: cpu
+    volumes:
+      - ./models:/app/models
+      - ./logs:/app/logs
+    command: python train.py --algo ppo --env Pendulum-v1 --episodes 100
+
+  # GPU training with MuJoCo
+  rl-gpu:
+    build:
+      context: .
+      target: gpu
+    volumes:
+      - ./models:/app/models
+      - ./logs:/app/logs
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    command: python train.py --algo sac --env HalfCheetah-v4 --episodes 500
+
+  # Interactive shell for development
+  rl-dev:
+    build:
+      context: .
+      target: gpu
+    volumes:
+      - .:/app
+    stdin_open: true
+    tty: true
+    command: /bin/bash

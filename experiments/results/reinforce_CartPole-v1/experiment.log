@@ -1,0 +1,23 @@
+======================================================================
+  Experiment: reinforce on CartPole-v1
+  Started:    2026-05-10T15:15:38.502479
+  Output:     /mnt/sda4/code/github/rl-codes/experiments/results/reinforce_CartPole-v1
+======================================================================
+
+Algorithm: reinforce | Env: CartPole-v1
+  Obs: (4,) | Action: (2,) (discrete)
+  Device: cpu
+  Update: per_episode
+  Logs:   /mnt/sda4/code/github/rl-codes/experiments/results/reinforce_CartPole-v1/logs/reinforce/CartPole-v1/
+  CSV:    /mnt/sda4/code/github/rl-codes/experiments/results/reinforce_CartPole-v1/logs/reinforce/CartPole-v1/metrics.csv
+
+
+======================================================================
+  Experiment completed successfully!
+  Episodes:     200
+  Total steps:  22013
+  Time:         69.7s
+  Steps/sec:    315.6
+  Best reward:  500.0
+  Final avg:    190.3
+======================================================================

@@ -1,0 +1,51 @@
+# ──────────────────────────────────────────────────────
+# RL Codes — Git Ignore
+# ──────────────────────────────────────────────────────
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Models & logs (large files)
+models/
+logs/
+tensorboard_logs/
+*.pth
+*.pt
+*.ckpt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+
+# Build
+dist/
+build/
+*.egg/
+
+# MuJoCo
+.mujoco/
+
+# Atari ROMs
+AutoROM/
+*.zip

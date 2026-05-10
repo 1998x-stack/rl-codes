@@ -1,0 +1,16 @@
+{
+  "algorithm": "reinforce",
+  "environment": "CartPole-v1",
+  "episodes": 200,
+  "max_steps": 500,
+  "started_at": "2026-05-10T15:15:38.502551",
+  "status": "completed",
+  "error": null,
+  "completed_at": "2026-05-10T15:16:48.251573",
+  "elapsed_seconds": 69.7,
+  "total_steps": 22013,
+  "steps_per_sec": 315.6,
+  "best_reward": 500.0,
+  "final_avg_reward": 190.28,
+  "episodes_completed": 200
+}
