@@ -1,0 +1,372 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RL Codes &mdash; RL Codes 0.1.0 documentation</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+
+  
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=01f34227"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Installation" href="installation.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="#" class="icon icon-home">
+            RL Codes
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Getting Started</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="installation.html">Installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="quickstart.html">Quick Start</a></li>
+<li class="toctree-l1"><a class="reference internal" href="tutorials/index.html">Tutorials</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Tutorials</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="tutorials/your_first_agent.html">Your First Agent</a></li>
+<li class="toctree-l1"><a class="reference internal" href="tutorials/comparing_algorithms.html">Comparing Algorithms</a></li>
+<li class="toctree-l1"><a class="reference internal" href="tutorials/custom_environment.html">Custom Environments</a></li>
+<li class="toctree-l1"><a class="reference internal" href="tutorials/logging_monitoring.html">Logging and Monitoring</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Algorithms</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="algorithms/index.html">Algorithms</a></li>
+<li class="toctree-l1"><a class="reference internal" href="algorithms/value_based.html">Value-Based</a></li>
+<li class="toctree-l1"><a class="reference internal" href="algorithms/policy_gradient.html">Policy Gradient</a></li>
+<li class="toctree-l1"><a class="reference internal" href="algorithms/actor_critic.html">Actor-Critic</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="api/index.html">API Reference</a></li>
+<li class="toctree-l1"><a class="reference internal" href="api/factory.html">AgentFactory</a></li>
+<li class="toctree-l1"><a class="reference internal" href="api/agent.html">BaseAgent</a></li>
+<li class="toctree-l1"><a class="reference internal" href="api/buffer.html">Buffer</a></li>
+<li class="toctree-l1"><a class="reference internal" href="api/logger.html">TrainingLogger</a></li>
+<li class="toctree-l1"><a class="reference internal" href="api/networks.html">Networks</a></li>
+<li class="toctree-l1"><a class="reference internal" href="api/env_manager.html">EnvManager</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Project</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="changelog.html">Changelog</a></li>
+<li class="toctree-l1"><a class="reference internal" href="contributing.html">Contributing</a></li>
+<li class="toctree-l1"><a class="reference internal" href="license.html">License</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="#">RL Codes</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="#" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">RL Codes</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/index.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="rl-codes">
+<h1>RL Codes<a class="headerlink" href="#rl-codes" title="Link to this heading"></a></h1>
+<a class="reference external image-reference" href="https://www.python.org/"><img alt="https://img.shields.io/badge/python-3.10%2B-blue" src="https://img.shields.io/badge/python-3.10%2B-blue" />
+</a>
+<a class="reference external image-reference" href="https://github.com/1998x-stack/rl-codes"><img alt="https://img.shields.io/badge/algorithms-23-orange" src="https://img.shields.io/badge/algorithms-23-orange" />
+</a>
+<p><strong>23 Reinforcement Learning algorithms implemented in PyTorch.</strong></p>
+<p>RL Codes provides a <strong>factory-pattern</strong> collection of RL algorithms with unified
+interfaces, configurable environments, and production-ready tooling.</p>
+<div class="toctree-wrapper compound">
+<p class="caption" role="heading"><span class="caption-text">Getting Started</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="installation.html">Installation</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="installation.html#requirements">Requirements</a></li>
+<li class="toctree-l2"><a class="reference internal" href="installation.html#install-from-pypi">Install from PyPI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="installation.html#with-optional-dependencies">With optional dependencies</a></li>
+<li class="toctree-l2"><a class="reference internal" href="installation.html#install-from-source">Install from Source</a></li>
+<li class="toctree-l2"><a class="reference internal" href="installation.html#verify-installation">Verify Installation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="installation.html#cli-tool">CLI Tool</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="quickstart.html">Quick Start</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="quickstart.html#training-an-agent">Training an Agent</a></li>
+<li class="toctree-l2"><a class="reference internal" href="quickstart.html#available-algorithms">Available Algorithms</a></li>
+<li class="toctree-l2"><a class="reference internal" href="quickstart.html#logging-and-monitoring">Logging and Monitoring</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="tutorials/index.html">Tutorials</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/your_first_agent.html">Your First Agent</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/comparing_algorithms.html">Comparing Algorithms</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/custom_environment.html">Custom Environments</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/logging_monitoring.html">Logging and Monitoring</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/index.html#quick-links">Quick Links</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="toctree-wrapper compound">
+<p class="caption" role="heading"><span class="caption-text">Tutorials</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="tutorials/your_first_agent.html">Your First Agent</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/your_first_agent.html#prerequisites">Prerequisites</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/your_first_agent.html#step-1-choose-an-algorithm-and-environment">Step 1: Choose an Algorithm and Environment</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/your_first_agent.html#step-2-run-the-training-loop">Step 2: Run the Training Loop</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/your_first_agent.html#step-3-use-the-cli-even-easier">Step 3: Use the CLI (Even Easier!)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/your_first_agent.html#step-4-monitor-with-tensorboard">Step 4: Monitor with TensorBoard</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/your_first_agent.html#step-5-save-and-load-models">Step 5: Save and Load Models</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/your_first_agent.html#next-steps">Next Steps</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="tutorials/comparing_algorithms.html">Comparing Algorithms</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/comparing_algorithms.html#why-compare-algorithms">Why Compare Algorithms?</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/comparing_algorithms.html#setting-up-the-comparison">Setting Up the Comparison</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/comparing_algorithms.html#visualizing-results">Visualizing Results</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/comparing_algorithms.html#expected-results-on-cartpole-v1">Expected Results on CartPole-v1</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/comparing_algorithms.html#using-the-experiment-runner">Using the Experiment Runner</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/comparing_algorithms.html#comparing-on-continuous-environments">Comparing on Continuous Environments</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/comparing_algorithms.html#key-takeaways">Key Takeaways</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/comparing_algorithms.html#next-steps">Next Steps</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="tutorials/custom_environment.html">Custom Environments</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/custom_environment.html#registering-a-custom-environment">Registering a Custom Environment</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/custom_environment.html#training-on-the-custom-environment">Training on the Custom Environment</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/custom_environment.html#adding-your-environment-to-the-registry">Adding Your Environment to the Registry</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/custom_environment.html#using-mujoco-or-atari-environments">Using MuJoCo or Atari Environments</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/custom_environment.html#environment-wrappers">Environment Wrappers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/custom_environment.html#creating-multi-environment-setups">Creating Multi-Environment Setups</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/custom_environment.html#next-steps">Next Steps</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="tutorials/logging_monitoring.html">Logging and Monitoring</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/logging_monitoring.html#automatic-logging">Automatic Logging</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/logging_monitoring.html#console-output">Console Output</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/logging_monitoring.html#csv-metrics">CSV Metrics</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/logging_monitoring.html#tensorboard-dashboard">TensorBoard Dashboard</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/logging_monitoring.html#custom-logging">Custom Logging</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/logging_monitoring.html#error-handling">Error Handling</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/logging_monitoring.html#analyzing-multiple-runs">Analyzing Multiple Runs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tutorials/logging_monitoring.html#next-steps">Next Steps</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="toctree-wrapper compound">
+<p class="caption" role="heading"><span class="caption-text">Algorithms</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="algorithms/index.html">Algorithms</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="algorithms/value_based.html">Value-Based</a></li>
+<li class="toctree-l2"><a class="reference internal" href="algorithms/policy_gradient.html">Policy Gradient</a></li>
+<li class="toctree-l2"><a class="reference internal" href="algorithms/actor_critic.html">Actor-Critic</a></li>
+<li class="toctree-l2"><a class="reference internal" href="algorithms/index.html#algorithm-comparison">Algorithm Comparison</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="algorithms/value_based.html">Value-Based</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="algorithms/value_based.html#dqn-deep-q-network">DQN (Deep Q-Network)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="algorithms/value_based.html#double-dqn">Double DQN</a></li>
+<li class="toctree-l2"><a class="reference internal" href="algorithms/value_based.html#dueling-dqn">Dueling DQN</a></li>
+<li class="toctree-l2"><a class="reference internal" href="algorithms/value_based.html#c51-categorical-dqn">C51 (Categorical DQN)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="algorithms/value_based.html#rainbow">Rainbow</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="algorithms/policy_gradient.html">Policy Gradient</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="algorithms/policy_gradient.html#reinforce">REINFORCE</a></li>
+<li class="toctree-l2"><a class="reference internal" href="algorithms/policy_gradient.html#reinforce-baseline">REINFORCE + Baseline</a></li>
+<li class="toctree-l2"><a class="reference internal" href="algorithms/policy_gradient.html#acktr">ACKTR</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="algorithms/actor_critic.html">Actor-Critic</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="algorithms/actor_critic.html#ppo-proximal-policy-optimization">PPO (Proximal Policy Optimization)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="algorithms/actor_critic.html#sac-soft-actor-critic">SAC (Soft Actor-Critic)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="algorithms/actor_critic.html#td3-twin-delayed-ddpg">TD3 (Twin Delayed DDPG)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="algorithms/actor_critic.html#ddpg">DDPG</a></li>
+<li class="toctree-l2"><a class="reference internal" href="algorithms/actor_critic.html#other-algorithms">Other Algorithms</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="toctree-wrapper compound">
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="api/index.html">API Reference</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="api/factory.html">AgentFactory</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/agent.html">BaseAgent</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/buffer.html">Buffer</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/logger.html">TrainingLogger</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/networks.html">Networks</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/env_manager.html">EnvManager</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/index.html#core-classes">Core Classes</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="api/factory.html">AgentFactory</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="api/factory.html#rl_codes.core.factory.AgentFactory"><code class="docutils literal notranslate"><span class="pre">AgentFactory</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/factory.html#usage-examples">Usage Examples</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="api/agent.html">BaseAgent</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="api/agent.html#rl_codes.core.agent.BaseAgent"><code class="docutils literal notranslate"><span class="pre">BaseAgent</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/agent.html#interface">Interface</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="api/buffer.html">Buffer</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="api/buffer.html#replaybuffer">ReplayBuffer</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/buffer.html#rolloutbuffer">RolloutBuffer</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="api/logger.html">TrainingLogger</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="api/logger.html#rl_codes.core.logger.TrainingLogger"><code class="docutils literal notranslate"><span class="pre">TrainingLogger</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="api/networks.html">Networks</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="api/networks.html#mlp">MLP</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/networks.html#cnn">CNN</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/networks.html#actorcriticnet">ActorCriticNet</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="api/env_manager.html">EnvManager</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="api/env_manager.html#rl_codes.core.env_manager.EnvManager"><code class="docutils literal notranslate"><span class="pre">EnvManager</span></code></a></li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="toctree-wrapper compound">
+<p class="caption" role="heading"><span class="caption-text">Project</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="changelog.html">Changelog</a></li>
+<li class="toctree-l1"><a class="reference internal" href="contributing.html">Contributing</a></li>
+<li class="toctree-l1"><a class="reference internal" href="license.html">License</a></li>
+</ul>
+</div>
+<section id="installation">
+<h2>Installation<a class="headerlink" href="#installation" title="Link to this heading"></a></h2>
+<p>Install from PyPI:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">pip</span> <span class="n">install</span> <span class="n">rl</span><span class="o">-</span><span class="n">codes</span>
+</pre></div>
+</div>
+<p>Or from source:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">git</span> <span class="n">clone</span> <span class="n">https</span><span class="p">:</span><span class="o">//</span><span class="n">github</span><span class="o">.</span><span class="n">com</span><span class="o">/</span><span class="mi">1998</span><span class="n">x</span><span class="o">-</span><span class="n">stack</span><span class="o">/</span><span class="n">rl</span><span class="o">-</span><span class="n">codes</span>
+<span class="n">cd</span> <span class="n">rl</span><span class="o">-</span><span class="n">codes</span>
+<span class="n">pip</span> <span class="n">install</span> <span class="o">-</span><span class="n">e</span> <span class="o">.</span>
+</pre></div>
+</div>
+</section>
+<section id="quick-start">
+<h2>Quick Start<a class="headerlink" href="#quick-start" title="Link to this heading"></a></h2>
+<p>Train PPO on CartPole in 3 lines of code:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">rl_codes</span><span class="w"> </span><span class="kn">import</span> <span class="n">AgentFactory</span>
+
+<span class="n">factory</span> <span class="o">=</span> <span class="n">AgentFactory</span><span class="p">()</span>
+<span class="n">agent</span> <span class="o">=</span> <span class="n">factory</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="s2">&quot;ppo&quot;</span><span class="p">,</span> <span class="s2">&quot;CartPole-v1&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Or use the CLI:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">rl</span><span class="o">-</span><span class="n">train</span> <span class="o">--</span><span class="n">algo</span> <span class="n">ppo</span> <span class="o">--</span><span class="n">env</span> <span class="n">CartPole</span><span class="o">-</span><span class="n">v1</span> <span class="o">--</span><span class="n">episodes</span> <span class="mi">1000</span>
+</pre></div>
+</div>
+</section>
+<section id="algorithm-matrix">
+<h2>Algorithm Matrix<a class="headerlink" href="#algorithm-matrix" title="Link to this heading"></a></h2>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Strategy</p></th>
+<th class="head"><p>Discrete</p></th>
+<th class="head"><p>Continuous</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Value-Based</p></td>
+<td><p>DQN · Double DQN · Dueling DQN · C51
+· Rainbow</p></td>
+<td><p>NAF</p></td>
+</tr>
+<tr class="row-odd"><td><p>Policy Gradient</p></td>
+<td><p>REINFORCE · REINFORCE+Baseline · ACKTR</p></td>
+<td><p>REINFORCE-C · Reparam PG</p></td>
+</tr>
+<tr class="row-even"><td><p>Actor-Critic</p></td>
+<td><p>A2C · A3C · Discrete PPO · Discrete
+SAC</p></td>
+<td><p>SAC · SAC-v1 · PPO ·
+DDPG · TD3 · TQC · GAIL
+· HER</p></td>
+</tr>
+</tbody>
+</table>
+<p>All <strong>23 algorithms</strong> are verified to run on their target environments.</p>
+</section>
+<section id="indices-and-tables">
+<h2>Indices and tables<a class="headerlink" href="#indices-and-tables" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p><a class="reference internal" href="genindex.html"><span class="std std-ref">Index</span></a></p></li>
+<li><p><a class="reference internal" href="py-modindex.html"><span class="std std-ref">Module Index</span></a></p></li>
+<li><p><a class="reference internal" href="search.html"><span class="std std-ref">Search Page</span></a></p></li>
+</ul>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="installation.html" class="btn btn-neutral float-right" title="Installation" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, RL Codes Contributors.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

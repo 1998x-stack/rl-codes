@@ -1,0 +1,229 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Actor-Critic &mdash; RL Codes 0.1.0 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+
+  
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=01f34227"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="API Reference" href="../api/index.html" />
+    <link rel="prev" title="Policy Gradient" href="policy_gradient.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            RL Codes
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Getting Started</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../installation.html">Installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../quickstart.html">Quick Start</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../tutorials/index.html">Tutorials</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Tutorials</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../tutorials/your_first_agent.html">Your First Agent</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../tutorials/comparing_algorithms.html">Comparing Algorithms</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../tutorials/custom_environment.html">Custom Environments</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../tutorials/logging_monitoring.html">Logging and Monitoring</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Algorithms</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="index.html">Algorithms</a></li>
+<li class="toctree-l1"><a class="reference internal" href="value_based.html">Value-Based</a></li>
+<li class="toctree-l1"><a class="reference internal" href="policy_gradient.html">Policy Gradient</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Actor-Critic</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#ppo-proximal-policy-optimization">PPO (Proximal Policy Optimization)</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#key-features">Key Features</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#loss-function">Loss Function</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#sac-soft-actor-critic">SAC (Soft Actor-Critic)</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#id1">Key Features</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#td3-twin-delayed-ddpg">TD3 (Twin Delayed DDPG)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#ddpg">DDPG</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#other-algorithms">Other Algorithms</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../api/index.html">API Reference</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/factory.html">AgentFactory</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/agent.html">BaseAgent</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/buffer.html">Buffer</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/logger.html">TrainingLogger</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/networks.html">Networks</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/env_manager.html">EnvManager</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Project</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../changelog.html">Changelog</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../contributing.html">Contributing</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../license.html">License</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">RL Codes</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="index.html">Algorithms</a></li>
+      <li class="breadcrumb-item active">Actor-Critic</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/algorithms/actor_critic.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="actor-critic">
+<h1>Actor-Critic<a class="headerlink" href="#actor-critic" title="Link to this heading"></a></h1>
+<p>Actor-Critic methods jointly learn a policy (Actor) and a value function (Critic).</p>
+<section id="ppo-proximal-policy-optimization">
+<h2>PPO (Proximal Policy Optimization)<a class="headerlink" href="#ppo-proximal-policy-optimization" title="Link to this heading"></a></h2>
+<p><strong>Paper</strong>: Schulman et al. (2017). “Proximal Policy Optimization Algorithms.” <em>arXiv</em>.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">agent</span> <span class="o">=</span> <span class="n">AgentFactory</span><span class="p">()</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="s2">&quot;ppo&quot;</span><span class="p">,</span> <span class="s2">&quot;HalfCheetah-v4&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+<section id="key-features">
+<h3>Key Features<a class="headerlink" href="#key-features" title="Link to this heading"></a></h3>
+<ul class="simple">
+<li><p>Clipped surrogate loss prevents destructive updates</p></li>
+<li><p>GAE for advantage estimation</p></li>
+<li><p>Multiple epochs per rollout</p></li>
+<li><p>Supports both discrete and continuous actions</p></li>
+</ul>
+</section>
+<section id="loss-function">
+<h3>Loss Function<a class="headerlink" href="#loss-function" title="Link to this heading"></a></h3>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>L(θ) = min(r(θ)·A, clip(r(θ), 1-ε, 1+ε)·A)
+</pre></div>
+</div>
+<p>where r(θ) = π_new/π_old is the probability ratio.</p>
+</section>
+</section>
+<section id="sac-soft-actor-critic">
+<h2>SAC (Soft Actor-Critic)<a class="headerlink" href="#sac-soft-actor-critic" title="Link to this heading"></a></h2>
+<p><strong>Paper</strong>: Haarnoja et al. (2018). “Soft Actor-Critic: Off-Policy Maximum Entropy Deep RL.” <em>ICML</em>.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">agent</span> <span class="o">=</span> <span class="n">AgentFactory</span><span class="p">()</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="s2">&quot;sac&quot;</span><span class="p">,</span> <span class="s2">&quot;Humanoid-v5&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Maximizes expected return plus entropy:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">J</span><span class="p">(</span><span class="n">π</span><span class="p">)</span> <span class="o">=</span> <span class="n">E</span><span class="p">[</span><span class="n">Σ</span> <span class="n">r</span> <span class="o">+</span> <span class="n">α·H</span><span class="p">(</span><span class="n">π</span><span class="p">)]</span>
+</pre></div>
+</div>
+<section id="id1">
+<h3>Key Features<a class="headerlink" href="#id1" title="Link to this heading"></a></h3>
+<ul class="simple">
+<li><p>Off-policy, sample efficient</p></li>
+<li><p>Automatic temperature tuning (α)</p></li>
+<li><p>Dual critics with min-Q</p></li>
+<li><p>Tanh squashing for continuous actions</p></li>
+</ul>
+</section>
+</section>
+<section id="td3-twin-delayed-ddpg">
+<h2>TD3 (Twin Delayed DDPG)<a class="headerlink" href="#td3-twin-delayed-ddpg" title="Link to this heading"></a></h2>
+<p><strong>Paper</strong>: Fujimoto et al. (2018). “Addressing Function Approximation Error in Actor-Critic Methods.” <em>ICML</em>.</p>
+<p>Three improvements over DDPG:</p>
+<ol class="arabic simple">
+<li><p><strong>Twin Critics</strong>: Q₁, Q₂ → take min to reduce overestimation</p></li>
+<li><p><strong>Delayed Updates</strong>: Update actor every 2 critic steps</p></li>
+<li><p><strong>Target Smoothing</strong>: Add clipped noise to target actions</p></li>
+</ol>
+</section>
+<section id="ddpg">
+<h2>DDPG<a class="headerlink" href="#ddpg" title="Link to this heading"></a></h2>
+<p><strong>Paper</strong>: Lillicrap et al. (2016). “Continuous Control with Deep RL.” <em>ICLR</em>.</p>
+<p>Deterministic policy gradient with:
+- Actor μ(s) → action
+- Critic Q(s,a) → value
+- OU noise for exploration
+- Target networks for stability</p>
+</section>
+<section id="other-algorithms">
+<h2>Other Algorithms<a class="headerlink" href="#other-algorithms" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p><strong>A2C</strong>: Synchronous Advantage Actor-Critic</p></li>
+<li><p><strong>A3C</strong>: Asynchronous A3C (multi-worker)</p></li>
+<li><p><strong>TQC</strong>: Truncated Quantile Critics (SAC++ with N critics)</p></li>
+<li><p><strong>GAIL</strong>: Generative Adversarial Imitation Learning</p></li>
+<li><p><strong>HER</strong>: Hindsight Experience Replay</p></li>
+</ul>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="policy_gradient.html" class="btn btn-neutral float-left" title="Policy Gradient" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="../api/index.html" class="btn btn-neutral float-right" title="API Reference" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, RL Codes Contributors.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

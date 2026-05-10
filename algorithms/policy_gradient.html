@@ -1,0 +1,189 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Policy Gradient &mdash; RL Codes 0.1.0 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+
+  
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=01f34227"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Actor-Critic" href="actor_critic.html" />
+    <link rel="prev" title="Value-Based" href="value_based.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            RL Codes
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Getting Started</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../installation.html">Installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../quickstart.html">Quick Start</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../tutorials/index.html">Tutorials</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Tutorials</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../tutorials/your_first_agent.html">Your First Agent</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../tutorials/comparing_algorithms.html">Comparing Algorithms</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../tutorials/custom_environment.html">Custom Environments</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../tutorials/logging_monitoring.html">Logging and Monitoring</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Algorithms</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="index.html">Algorithms</a></li>
+<li class="toctree-l1"><a class="reference internal" href="value_based.html">Value-Based</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Policy Gradient</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#reinforce">REINFORCE</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#algorithm">Algorithm</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#key-properties">Key Properties</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#reinforce-baseline">REINFORCE + Baseline</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#acktr">ACKTR</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="actor_critic.html">Actor-Critic</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../api/index.html">API Reference</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/factory.html">AgentFactory</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/agent.html">BaseAgent</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/buffer.html">Buffer</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/logger.html">TrainingLogger</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/networks.html">Networks</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/env_manager.html">EnvManager</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Project</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../changelog.html">Changelog</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../contributing.html">Contributing</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../license.html">License</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">RL Codes</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="index.html">Algorithms</a></li>
+      <li class="breadcrumb-item active">Policy Gradient</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/algorithms/policy_gradient.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="policy-gradient">
+<h1>Policy Gradient<a class="headerlink" href="#policy-gradient" title="Link to this heading"></a></h1>
+<p>Policy Gradient methods directly optimize the policy π(a|s) without a critic.</p>
+<section id="reinforce">
+<h2>REINFORCE<a class="headerlink" href="#reinforce" title="Link to this heading"></a></h2>
+<p><strong>Paper</strong>: Williams (1992). “Simple Statistical Gradient-Following Algorithms.” <em>Machine Learning</em>.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">agent</span> <span class="o">=</span> <span class="n">AgentFactory</span><span class="p">()</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="s2">&quot;reinforce&quot;</span><span class="p">,</span> <span class="s2">&quot;CartPole-v1&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+<section id="algorithm">
+<h3>Algorithm<a class="headerlink" href="#algorithm" title="Link to this heading"></a></h3>
+<ol class="arabic simple">
+<li><p>Run complete episode, collect (s,a,r)</p></li>
+<li><p>Compute discounted returns: G_t = Σ γ^(k-t)·r_k</p></li>
+<li><p>Loss: L = -Σ G_t·log π(a|s)</p></li>
+<li><p>Gradient ascent on policy parameters</p></li>
+</ol>
+</section>
+<section id="key-properties">
+<h3>Key Properties<a class="headerlink" href="#key-properties" title="Link to this heading"></a></h3>
+<ul class="simple">
+<li><p>Pure on-policy</p></li>
+<li><p>High variance</p></li>
+<li><p>Simple but effective</p></li>
+</ul>
+</section>
+</section>
+<section id="reinforce-baseline">
+<h2>REINFORCE + Baseline<a class="headerlink" href="#reinforce-baseline" title="Link to this heading"></a></h2>
+<p>Reduces variance by subtracting V(s) baseline:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">G</span><span class="s1">&#39;_t = G_t - V(s_t)</span>
+</pre></div>
+</div>
+<p>The baseline doesn’t change the expected gradient but dramatically reduces variance.</p>
+</section>
+<section id="acktr">
+<h2>ACKTR<a class="headerlink" href="#acktr" title="Link to this heading"></a></h2>
+<p><strong>Paper</strong>: Wu et al. (2017). “Scalable Trust-Region Method using Kronecker-Factored Approximation.” <em>NeurIPS</em>.</p>
+<p>Natural Policy Gradient with K-FAC approximation for efficient trust-region updates.</p>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="value_based.html" class="btn btn-neutral float-left" title="Value-Based" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="actor_critic.html" class="btn btn-neutral float-right" title="Actor-Critic" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, RL Codes Contributors.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

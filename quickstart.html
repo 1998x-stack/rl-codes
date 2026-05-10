@@ -1,0 +1,222 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quick Start &mdash; RL Codes 0.1.0 documentation</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+
+  
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=01f34227"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Tutorials" href="tutorials/index.html" />
+    <link rel="prev" title="Installation" href="installation.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="index.html" class="icon icon-home">
+            RL Codes
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Getting Started</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="installation.html">Installation</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Quick Start</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#training-an-agent">Training an Agent</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#programmatic-api">Programmatic API</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#cli-usage">CLI Usage</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#available-algorithms">Available Algorithms</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#logging-and-monitoring">Logging and Monitoring</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="tutorials/index.html">Tutorials</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Tutorials</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="tutorials/your_first_agent.html">Your First Agent</a></li>
+<li class="toctree-l1"><a class="reference internal" href="tutorials/comparing_algorithms.html">Comparing Algorithms</a></li>
+<li class="toctree-l1"><a class="reference internal" href="tutorials/custom_environment.html">Custom Environments</a></li>
+<li class="toctree-l1"><a class="reference internal" href="tutorials/logging_monitoring.html">Logging and Monitoring</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Algorithms</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="algorithms/index.html">Algorithms</a></li>
+<li class="toctree-l1"><a class="reference internal" href="algorithms/value_based.html">Value-Based</a></li>
+<li class="toctree-l1"><a class="reference internal" href="algorithms/policy_gradient.html">Policy Gradient</a></li>
+<li class="toctree-l1"><a class="reference internal" href="algorithms/actor_critic.html">Actor-Critic</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="api/index.html">API Reference</a></li>
+<li class="toctree-l1"><a class="reference internal" href="api/factory.html">AgentFactory</a></li>
+<li class="toctree-l1"><a class="reference internal" href="api/agent.html">BaseAgent</a></li>
+<li class="toctree-l1"><a class="reference internal" href="api/buffer.html">Buffer</a></li>
+<li class="toctree-l1"><a class="reference internal" href="api/logger.html">TrainingLogger</a></li>
+<li class="toctree-l1"><a class="reference internal" href="api/networks.html">Networks</a></li>
+<li class="toctree-l1"><a class="reference internal" href="api/env_manager.html">EnvManager</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Project</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="changelog.html">Changelog</a></li>
+<li class="toctree-l1"><a class="reference internal" href="contributing.html">Contributing</a></li>
+<li class="toctree-l1"><a class="reference internal" href="license.html">License</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">RL Codes</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Quick Start</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/quickstart.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="quick-start">
+<h1>Quick Start<a class="headerlink" href="#quick-start" title="Link to this heading"></a></h1>
+<section id="training-an-agent">
+<h2>Training an Agent<a class="headerlink" href="#training-an-agent" title="Link to this heading"></a></h2>
+<section id="programmatic-api">
+<h3>Programmatic API<a class="headerlink" href="#programmatic-api" title="Link to this heading"></a></h3>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">rl_codes</span><span class="w"> </span><span class="kn">import</span> <span class="n">AgentFactory</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">gymnasium</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">gym</span>
+
+<span class="c1"># Create factory and agent</span>
+<span class="n">factory</span> <span class="o">=</span> <span class="n">AgentFactory</span><span class="p">()</span>
+<span class="n">agent</span> <span class="o">=</span> <span class="n">factory</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="s2">&quot;ppo&quot;</span><span class="p">,</span> <span class="s2">&quot;CartPole-v1&quot;</span><span class="p">)</span>
+
+<span class="c1"># Training loop</span>
+<span class="n">env</span> <span class="o">=</span> <span class="n">gym</span><span class="o">.</span><span class="n">make</span><span class="p">(</span><span class="s2">&quot;CartPole-v1&quot;</span><span class="p">)</span>
+<span class="n">state</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">env</span><span class="o">.</span><span class="n">reset</span><span class="p">()</span>
+
+<span class="k">for</span> <span class="n">step</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1000</span><span class="p">):</span>
+    <span class="n">action</span> <span class="o">=</span> <span class="n">agent</span><span class="o">.</span><span class="n">act</span><span class="p">(</span><span class="n">state</span><span class="p">)</span>
+    <span class="n">next_state</span><span class="p">,</span> <span class="n">reward</span><span class="p">,</span> <span class="n">terminated</span><span class="p">,</span> <span class="n">truncated</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">env</span><span class="o">.</span><span class="n">step</span><span class="p">(</span><span class="n">action</span><span class="p">)</span>
+    <span class="n">done</span> <span class="o">=</span> <span class="n">terminated</span> <span class="ow">or</span> <span class="n">truncated</span>
+
+    <span class="k">if</span> <span class="n">agent</span><span class="o">.</span><span class="n">update_frequency</span> <span class="o">==</span> <span class="s2">&quot;per_step&quot;</span><span class="p">:</span>
+        <span class="n">agent</span><span class="o">.</span><span class="n">store</span><span class="p">(</span><span class="n">state</span><span class="p">,</span> <span class="n">action</span><span class="p">,</span> <span class="n">reward</span><span class="p">,</span> <span class="n">next_state</span><span class="p">,</span> <span class="n">done</span><span class="p">)</span>
+        <span class="n">agent</span><span class="o">.</span><span class="n">update</span><span class="p">()</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="n">agent</span><span class="o">.</span><span class="n">record_reward</span><span class="p">(</span><span class="n">state</span><span class="p">,</span> <span class="n">action</span><span class="p">,</span> <span class="n">reward</span><span class="p">,</span> <span class="n">done</span><span class="p">)</span>
+
+    <span class="n">state</span> <span class="o">=</span> <span class="n">next_state</span>
+    <span class="k">if</span> <span class="n">done</span><span class="p">:</span> <span class="k">break</span>
+
+<span class="n">env</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>
+</pre></div>
+</div>
+</section>
+<section id="cli-usage">
+<h3>CLI Usage<a class="headerlink" href="#cli-usage" title="Link to this heading"></a></h3>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="c1"># Basic training</span>
+<span class="n">rl</span><span class="o">-</span><span class="n">train</span> <span class="o">--</span><span class="n">algo</span> <span class="n">ppo</span> <span class="o">--</span><span class="n">env</span> <span class="n">CartPole</span><span class="o">-</span><span class="n">v1</span> <span class="o">--</span><span class="n">episodes</span> <span class="mi">1000</span>
+
+<span class="c1"># With custom hyperparameters</span>
+<span class="n">rl</span><span class="o">-</span><span class="n">train</span> <span class="o">--</span><span class="n">algo</span> <span class="n">sac</span> <span class="o">--</span><span class="n">env</span> <span class="n">HalfCheetah</span><span class="o">-</span><span class="n">v4</span> <span class="o">--</span><span class="n">lr</span> <span class="mf">1e-3</span> <span class="o">--</span><span class="n">episodes</span> <span class="mi">500</span>
+
+<span class="c1"># View TensorBoard</span>
+<span class="n">tensorboard</span> <span class="o">--</span><span class="n">logdir</span> <span class="n">logs</span><span class="o">/</span>
+</pre></div>
+</div>
+</section>
+</section>
+<section id="available-algorithms">
+<h2>Available Algorithms<a class="headerlink" href="#available-algorithms" title="Link to this heading"></a></h2>
+<p>List all available algorithms:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">rl_codes</span><span class="w"> </span><span class="kn">import</span> <span class="n">AgentFactory</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">AgentFactory</span><span class="o">.</span><span class="n">available</span><span class="p">())</span>
+</pre></div>
+</div>
+<p>Currently supports <strong>23 algorithms</strong>:</p>
+<ul class="simple">
+<li><p><strong>Value-Based</strong>: DQN, Double DQN, Dueling DQN, C51, Rainbow, NAF</p></li>
+<li><p><strong>Policy Gradient</strong>: REINFORCE, REINFORCE+Baseline, REINFORCE-C, Reparam PG, ACKTR</p></li>
+<li><p><strong>Actor-Critic</strong>: A2C, A3C, Discrete PPO, Discrete SAC, SAC, SAC-v1, PPO, DDPG, TD3, TQC, GAIL, HER</p></li>
+</ul>
+</section>
+<section id="logging-and-monitoring">
+<h2>Logging and Monitoring<a class="headerlink" href="#logging-and-monitoring" title="Link to this heading"></a></h2>
+<p>Every training run automatically produces:</p>
+<ul class="simple">
+<li><p>Console output with episode rewards</p></li>
+<li><p>Log files (loguru)</p></li>
+<li><p>CSV metrics for pandas analysis</p></li>
+<li><p>TensorBoard events for visualization</p></li>
+<li><p>Model checkpoints</p></li>
+</ul>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="installation.html" class="btn btn-neutral float-left" title="Installation" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="tutorials/index.html" class="btn btn-neutral float-right" title="Tutorials" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, RL Codes Contributors.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>
